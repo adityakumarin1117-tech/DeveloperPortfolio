@@ -1,50 +1,53 @@
 # Developer Portfolio — CSE103 Capstone
 
-A beginner-friendly developer ecosystem portfolio documenting my learning and practical work in Linux, Bash scripting, APIs, Git/GitHub, and web development.
+A student portfolio documenting practical learning in Linux, Bash scripting, APIs, Git/GitHub, and web development.
 
 ## Student Details
 
 - **Name:** Aditya Kumar
+- **Roll Number:** 2601010239
 - **Programme:** B.Tech — CSE Core
 - **Section:** D
 - **University:** K.R. Mangalam University
 - **Location:** Gurugram, Haryana, India
+- **Expected Graduation:** 2030
 
 ## Repository Structure
 
 | Folder / File | Purpose | Course Outcome |
 |---|---|---|
-| [Linux](./Linux/) | Linux system profile, command practice, and terminal evidence | CO1 |
-| [ShellScripts](./ShellScripts/) | Bash automation scripts and usage notes | CO2 |
-| [API](./API/) | API requests, JSON responses, Python/API work, and documentation | CO3 |
-| [Portfolio](./Portfolio/) | Resume, learning roadmap, and professional profile evidence | CO4 |
-| [Screenshots](./Screenshots/) | Screenshots supporting the completed activities | Evidence |
+| [Linux](./Linux/) | Linux system profile and command practice | CO1 |
+| [ShellScripts](./ShellScripts/) | Bash automation scripts and usage instructions | CO2 |
+| [API](./API/) | Python API request, JSON response, and notes | CO3 |
+| [Portfolio](./Portfolio/) | Learning roadmap and career-preparation materials | CO4 |
+| [Screenshots](./Screenshots/) | Genuine evidence screenshots for practical activities | Evidence |
 | [index.html](./index.html) | Portfolio website homepage | Portfolio |
-| [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) | Learning roadmap | CO4 |
+| [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) | Learning roadmap at repository root | CO4 |
 
 ## How to Explore
 
-1. Open each folder and read its README for the task description and submission checklist.
-2. Review the scripts and source files.
-3. Check the Screenshots folder for visual evidence as it is added.
-4. Open **index.html** to view the portfolio homepage.
+1. Read the README inside each folder.
+2. Review the Linux system profile and recorded command output.
+3. Read the Bash scripts before running them.
+4. Review the API Python program and saved JSON response.
+5. Open `index.html` to view the portfolio homepage.
+6. Check the Screenshots folder for genuine evidence as it is added.
 
 ## Tools and Technologies
 
-- Linux / Ubuntu
-- Bash
+- Ubuntu Linux / WSL2
+- Bash scripting
 - Git and GitHub
-- APIs, JSON, and Python
+- Python
+- HTTP APIs and JSON
 - HTML and CSS
 - Visual Studio Code
 
-## Submission Evidence
+## Evidence and Academic Integrity
 
-Add your actual terminal screenshots, API output screenshots, GitHub profile screenshot, and other assignment evidence to the relevant folders. Do not add sample or fabricated screenshots; use evidence captured from your own work.
+Screenshots are intended to document actual work performed by the student. Add your own terminal, program-output, and professional-profile screenshots to the relevant folders. Do not use sample images or fabricated evidence.
 
-## Current Status
-
-This repository contains the initial project structure and portfolio materials. Add each completed lab file and its genuine evidence to the matching folder as you finish it.
+Never commit passwords, API tokens, or other secrets to this public repository.
 
 ---
 
