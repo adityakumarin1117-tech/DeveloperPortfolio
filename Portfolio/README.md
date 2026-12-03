@@ -1,14 +1,24 @@
-# Professional Portfolio — CO4
+# Professional Portfolio
 
-Keep professional-development documents and evidence in this folder.
+This folder contains career-preparation materials for my B.Tech CSE learning journey.
 
-## Add your work here
+## Files
 
-- Resume PDF (for example, `Aditya_Kumar_Resume.pdf`).
-- Professional profile evidence, such as a LinkedIn profile screenshot.
-- GitHub profile screenshot.
-- Any supporting career or skills document.
+| File | Description |
+|---|---|
+| `learning-roadmap.md` | Six-semester learning and career-development roadmap |
 
-The learning roadmap currently lives at the repository root as [LEARNING_ROADMAP.md](../LEARNING_ROADMAP.md).
+## Planned Portfolio Evidence
 
-Only add accurate details and screenshots from your own profiles. Check documents for personal contact information before making the repository public.
+The following items can be added as they are completed:
+
+- ATS-friendly resume PDF
+- GitHub profile screenshot
+- LinkedIn profile screenshot
+- Portfolio website preview
+
+Only genuine and accurate information should be included. Before publishing screenshots, check that they do not reveal passwords, private messages, or other sensitive information.
+
+## Learning Roadmap
+
+The roadmap is maintained in this folder as `learning-roadmap.md`. A copy is also available at the repository root as `LEARNING_ROADMAP.md`.
