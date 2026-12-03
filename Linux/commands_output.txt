@@ -1,0 +1,33 @@
+===== CPU INFORMATION =====
+Architecture:                            x86_64
+CPU(s):                                  16
+On-line CPU(s) list:                     0-15
+Model name:                              AMD Ryzen 7 170 with Radeon Graphics
+NUMA node0 CPU(s):                       0-15
+===== MEMORY =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       609Mi       6.6Gi       4.2Mi       332Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+===== STORAGE =====
+NAME MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+sda    8:0    0 722.9M  1 disk 
+sdb    8:16   0  97.4M  1 disk /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+sdc    8:32   0     2G  0 disk [SWAP]
+sdd    8:48   0     1T  0 disk /mnt/wslg/distro
+                               /
+===== UBUNTU VERSION =====
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+===== KERNEL VERSION =====
+6.18.58.1-microsoft-standard-WSL2
