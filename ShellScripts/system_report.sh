@@ -1,7 +1,6 @@
 #!/bin/bash
 
 # Display a simple report about the current Linux environment.
-
 set -u
 
 echo "================================"
