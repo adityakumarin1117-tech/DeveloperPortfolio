@@ -1,48 +1,80 @@
 # Developer Portfolio — CSE103 Capstone
 
-A student portfolio documenting practical learning in Linux, Bash scripting, APIs, Git/GitHub, and web development.
+A beginner developer portfolio documenting practical learning in Linux, Bash scripting, Git/GitHub, API interaction, Markdown, and web development.
 
-## Student Details
-- **Name:** Aditya Kumar
-- **Roll Number:** 2601010239
-- **Programme:** B.Tech — CSE Core
-- **Section:** D
-- **University:** K.R. Mangalam University
-- **Location:** Gurugram, Haryana, India
-- **Expected Graduation:** 2030
+## Capstone Sections
+
+| Capstone question | Folder | Contents |
+|---|---|---|
+| Q1 — CO1: Linux | [Linux/](./Linux/) | System profile, Linux command explanations, and recorded command output |
+| Q2 — CO2: Shell scripting | [ShellScripts/](./ShellScripts/) | Three Bash automation scripts and usage instructions |
+| Q3 — CO3: API and Git | [API/](./API/) | Python API request, saved JSON response, and explanatory notes |
+| Q4 — CO4: Professional portfolio | [Portfolio/](./Portfolio/) | Professional profile links, learning roadmap, and resume area |
+| Supporting evidence | [Screenshots/](./Screenshots/) | Practical and portfolio screenshots, to be added from genuine captures |
+
+The [portfolio homepage](./index.html) provides a web-based overview of the work.
 
 ## Repository Structure
-| Folder / File | Purpose | Course Outcome |
-|---|---|---|
-| [Linux](./Linux/) | Linux system profile and command practice | CO1 |
-| [ShellScripts](./ShellScripts/) | Bash automation scripts and usage instructions | CO2 |
-| [API](./API/) | Python API request, JSON response, and notes | CO3 |
-| [Portfolio](./Portfolio/) | Learning roadmap and career-preparation materials | CO4 |
-| [Screenshots](./Screenshots/) | Genuine evidence screenshots for practical activities | Evidence |
-| [index.html](./index.html) | Portfolio website homepage | Portfolio |
-| [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) | Learning roadmap at repository root | CO4 |
 
-## How to Explore
-1. Read the README inside each folder.
-2. Review the Linux system profile and recorded command output.
-3. Read the Bash scripts before running them.
-4. Review the API Python program and saved JSON response.
-5. Open `index.html` to view the portfolio homepage.
-6. Check the Screenshots folder for genuine evidence as it is added.
+```text
+DeveloperPortfolio/
+├── Linux/
+│   ├── README.md
+│   ├── system_profile.md
+│   └── commands_output.txt
+├── ShellScripts/
+│   ├── README.md
+│   ├── system_report.sh
+│   ├── backup.sh
+│   └── organize_files.sh
+├── API/
+│   ├── README.md
+│   ├── api_request.py
+│   ├── response.json
+│   └── api-notes.md
+├── Portfolio/
+│   ├── README.md
+│   └── learning-roadmap.md
+├── Screenshots/
+│   ├── Linux/
+│   ├── ShellScripts/
+│   ├── API/
+│   └── Portfolio/
+├── LEARNING_ROADMAP.md
+├── index.html
+└── README.md
+```
 
 ## Tools and Technologies
+
 - Ubuntu Linux / WSL2
-- Bash scripting
+- Bash and standard Linux utilities
 - Git and GitHub
-- Python
-- HTTP APIs and JSON
+- Python, HTTP requests, and JSON
+- Markdown
 - HTML and CSS
 - Visual Studio Code
 
-## Evidence and Academic Integrity
-Screenshots should document actual work performed by the student. Add your own terminal, program-output, and professional-profile screenshots to the relevant folders. Do not use sample images or fabricated evidence.
+## Evidence and Completion Notes
 
-Never commit passwords, API tokens, or other secrets to this public repository.
+The code and written documentation are included in their respective folders. Supporting screenshots must be captured from the student's own practical work and added to `Screenshots/`. The resume PDF and genuine profile/practical screenshots are not included yet; see [Portfolio/README.md](./Portfolio/README.md) and [Screenshots/README.md](./Screenshots/README.md) for the remaining evidence checklist.
+
+Do not present planned activities as completed work. Update skill levels, certifications, and roadmap progress when they are actually achieved.
+
+## How to Explore
+
+1. Start with the README in each capstone folder.
+2. Review the Linux system profile and saved command output.
+3. Read each Bash script and its safety notes before running it.
+4. Review the Python API program, saved JSON response, and API notes.
+5. Open `index.html` to view the portfolio homepage.
+6. Check `Screenshots/` for genuine evidence as it is uploaded.
+
+## Academic Integrity and Security
+
+- Only include screenshots of work actually performed.
+- Keep personal profile information accurate and current.
+- Never commit passwords, API tokens, private keys, or other secrets to this public repository.
 
 ---
-**Maintained by Aditya Kumar** | B.Tech CSE Core, Section D
+Maintained as a CSE103 capstone learning portfolio.
