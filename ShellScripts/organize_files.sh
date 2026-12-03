@@ -2,11 +2,9 @@
 
 # Organize regular files in ~/Organizer_Test into folders by extension.
 # This script is intended for practice with sample files.
-
 set -u
 
 FOLDER="$HOME/Organizer_Test"
-
 mkdir -p "$FOLDER"
 
 for file in "$FOLDER"/*; do
