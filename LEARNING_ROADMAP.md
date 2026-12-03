@@ -1,185 +1,141 @@
 # K.R. MANGALAM UNIVERSITY
-## B.Tech CSE – SIX-SEMESTER LEARNING ROADMAP
+## B.Tech CSE — Six-Semester Learning Roadmap
 
-**Student Name:** Aditya Kumar  
-**Roll Number:** 2601010239  
-**Branch:** CSE Core  
+**Student:** Aditya Kumar  
+**Programme:** B.Tech CSE Core  
 **Section:** D  
-**Graduation Target:** 2030  
-**Specialisation:** Track A – Software / Full-Stack Development
+**Expected graduation:** 2030  
+**Planned direction:** Software / Full-Stack Development
+
+> This document is a forward-looking plan, not a claim that every listed skill, project, or certification has been completed. Update the progress notes as work is actually finished.
 
 ---
 
-## 1. CURRENT SKILL ASSESSMENT
+## 1. Current Skill Assessment
 
-| Technical Skill | Current Level |
+| Skill | Current self-assessment |
 |---|---|
-| Python | 2 – Beginner |
-| Linux / Bash | 2 – Beginner |
-| Git / GitHub | 2 – Beginner |
-| DSA | 1 – No Knowledge |
-| Databases | 1 – No Knowledge |
-| Web Development | 1 – No Knowledge |
+| Python | Beginner |
+| Linux / Bash | Beginner |
+| Git / GitHub | Beginner |
+| Data Structures and Algorithms | Learning plan |
+| Databases | Not started / planned |
+| Web Development | Beginner / learning |
 
-**Rating:** 1 = No Knowledge, 2 = Beginner, 3 = Intermediate, 4 = Advanced.
+Use these levels as an honest self-assessment and revise them when your ability changes.
 
-## 2. SEMESTER-WISE LEARNING ROADMAP
+## 2. Semester-Wise Roadmap
 
-### SEMESTER 1 – FOUNDATIONS (CURRENT)
+### Semester 1 — Foundations
+**Focus:** Programming fundamentals, Linux, Bash, Git/GitHub, Markdown, and basic HTML/CSS.
 
-**University Subjects:** Programming Fundamentals, Mathematics, Physics, Computer Science Fundamentals, CSE103 Lab and HTML/CSS Fundamentals (subject names to be verified).
+**Planned deliverables:**
+- Complete and document the CSE103 lab practicals.
+- Maintain the DeveloperPortfolio repository.
+- Build a simple HTML/CSS portfolio page.
+- Practise Python fundamentals.
 
-**Core Skills:**
-- Python programming basics
-- Linux commands and Bash
-- Git and GitHub
-- HTML and CSS basics
+**Learning platforms:** HackerRank, freeCodeCamp, GitHub.
 
-**Projects:**
-- CSE103 Lab Portfolio
-- GitHub Profile README
-- DeveloperPortfolio Repository
-
-**Certification Target:** HackerRank Python Basic.
-
-**Platforms:** HackerRank, freeCodeCamp, GitHub.
-
-**Weekly Habit:** 2–3 hours of additional technical practice.
-
-### SEMESTER 2 – CORE COMPUTER SCIENCE
-
-**Core Skills:**
-- Data Structures and Algorithms
-- Arrays, linked lists, stacks and queues
-- Python OOP
+### Semester 2 — Core Computer Science
+**Focus:**
+- Data structures and algorithms
+- Arrays, linked lists, stacks, and queues
+- Object-oriented programming
 - C++ fundamentals
 
-**Projects:**
-- DSA Implementation Repository
-- Implement at least five data structures.
+**Planned project:** A repository containing clear implementations of core data structures.
 
-**Certification Target:** NPTEL Python Programming (if available).
+**Learning platforms:** LeetCode, GeeksforGeeks, HackerRank.
 
-**Platforms:** LeetCode, GeeksforGeeks, HackerRank.
-
-### SEMESTER 3 – INTERMEDIATE
-
-**Core Skills:**
-- MySQL and SQL
-- HTML, CSS and JavaScript
+### Semester 3 — Databases and Web Foundations
+**Focus:**
+- SQL and MySQL
+- JavaScript
 - Database Management Systems
 - Computer Networks and Operating Systems
 
-**Project:**
-- Student Record Management System using Python and MySQL.
+**Planned project:** Student Record Management System using Python and MySQL.
 
-**Certification Target:** Google IT Support Certificate (optional).
-
-**Platforms:** HackerRank SQL, freeCodeCamp.
-
-### SEMESTER 4 – INTERMEDIATE-ADVANCED
-
-**Core Skills:**
+### Semester 4 — Backend Development
+**Focus:**
 - Flask or Django
 - REST API development
-- Advanced Python
-- Database integration
+- Python application structure
+- Database integration and testing
 
-**Project:**
-- Full-stack Task Manager Application using Flask, SQLite, HTML and CSS.
+**Planned project:** Task Manager application using a Python backend and a database.
 
-**Certification Target:** AWS Cloud Practitioner Essentials.
-
-**Platforms:** LeetCode, GitHub, AWS Skill Builder.
-
-### SEMESTER 5 – SPECIALISATION
-
-**Chosen Track A – Software / Full-Stack Development**
-
-**Core Skills:**
-- React.js
+### Semester 5 — Full-Stack Development
+**Focus:**
+- React
 - Node.js
-- MongoDB
+- MongoDB or another suitable database
 - REST APIs
 - Docker fundamentals
 
-**Projects:**
-1. Full-stack E-commerce Website.
-2. Student Management Web Application.
+**Planned projects:**
+1. Full-stack e-commerce demonstration.
+2. Student management web application.
 
-**Personal Project Idea:**
-Student Productivity and Expense Tracker – a website to manage daily tasks, expenses and study progress.
+**Career target:** Explore internship opportunities and build projects that demonstrate practical skills.
 
-**Internship Target:** Apply for a two-month software development internship.
-
-**Certification Target:** Meta Front-End Developer (Coursera).
-
-### SEMESTER 6 – INDUSTRY READY
-
-**Core Skills:**
-- Advanced DSA
+### Semester 6 — Industry Preparation
+**Focus:**
+- Advanced DSA and problem solving
 - Full-stack development
-- Software testing
+- Software testing and debugging
 - Technical interview preparation
 
-**Project:**
-- Major capstone project with a team of 3–4 students.
-
-**Career Preparation:**
-- Prepare an ATS-friendly resume.
-- Maintain at least five quality GitHub repositories.
-- Improve LinkedIn profile.
-- Practise technical and HR interviews.
-- Apply for campus and off-campus placements.
-
-**Final Goal:** Secure a software development placement or job opportunity before graduation.
+**Planned deliverables:**
+- A substantial capstone project.
+- An accurate, updated resume.
+- A portfolio of well-documented GitHub projects.
+- A complete LinkedIn profile.
+- Preparation for internship and placement interviews.
 
 ---
 
-## 3. THREE MONTHLY TARGETS – CURRENT SEMESTER
+## 3. First-Semester Practice Targets
 
-**Month 1:**
-- Complete Python programming fundamentals.
-- Solve 15 Python problems on HackerRank.
-- Learn 15 essential Linux commands.
+These are targets to work toward; mark them complete only after doing the work.
 
-**Month 2:**
-- Complete CSE103 Linux and Git lab exercises.
-- Upload lab work to GitHub.
-- Learn basic HTML and CSS.
+| Area | Target | Progress |
+|---|---|---|
+| Python | Complete fundamentals and solve practice problems | Not yet verified |
+| Linux | Practise essential terminal commands | Not yet verified |
+| Git/GitHub | Commit and document lab work | In progress / update honestly |
+| HTML/CSS | Build and review a basic portfolio page | In progress / update honestly |
+| API | Run and understand a basic Python GET request | Not yet verified |
 
-**Month 3:**
-- Prepare for HackerRank Python Basic certification.
-- Improve GitHub profile and README.
-- Build one small Python project.
+## 4. Mentorship Plan
+
+**Mentor:** To be confirmed.
+
+After identifying a faculty member or senior student, add their name only with their permission. Seek guidance on programming fundamentals, project reviews, internships, and career planning.
+
+## 5. Milestone Summary
+
+| Semester | Main theme | Planned deliverable |
+|---|---|---|
+| 1 | Foundations | CSE103 practical portfolio |
+| 2 | Core CS | Data structures and algorithms repository |
+| 3 | Databases and web | Student Record Management System |
+| 4 | Backend | Task Manager application |
+| 5 | Full-stack | Two substantial web projects |
+| 6 | Industry preparation | Capstone project and placement preparation |
+
+## 6. Review Schedule
+
+At the end of each semester:
+1. Update the skills table honestly.
+2. Mark completed projects and certifications only after completion.
+3. Add links to working projects.
+4. Record what needs improvement.
+5. Revise the next semester's learning targets.
 
 ---
-
-## 4. MENTORSHIP PLAN
-
-**Mentor:** [Add actual faculty member or senior student's name]
-
-I plan to approach this mentor for guidance regarding programming, projects, internships and career development.
-
----
-
-## 5. SEMESTER MILESTONE SUMMARY
-
-| Semester | Theme | Key Deliverable | Certification |
-|---|---|---|---|
-| Sem 1 | Foundations | CSE103 Portfolio | HackerRank Python Basic |
-| Sem 2 | Core CS | DSA Repository | NPTEL Python |
-| Sem 3 | Intermediate | Student Record System | Google IT Support |
-| Sem 4 | Advanced | Task Manager App | AWS Cloud learning |
-| Sem 5 | Specialisation | Two projects + Internship | Meta Front-End |
-| Sem 6 | Industry Ready | Capstone + Placement | Track-related certification |
-
----
-
-## 6. CONCLUSION
-
-This six-semester learning roadmap will help me develop strong programming fundamentals, practical software development skills and professional experience. I will regularly update this roadmap at the beginning of every semester and maintain my projects and learning progress on GitHub.
 
 **Student:** Aditya Kumar  
-**B.Tech CSE Core – Section D**  
-**K.R. Mangalam University**
+**Programme:** B.Tech CSE Core  
+**University:** K.R. Mangalam University
