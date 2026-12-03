@@ -3,7 +3,6 @@
 A student portfolio documenting practical learning in Linux, Bash scripting, APIs, Git/GitHub, and web development.
 
 ## Student Details
-
 - **Name:** Aditya Kumar
 - **Roll Number:** 2601010239
 - **Programme:** B.Tech — CSE Core
@@ -13,7 +12,6 @@ A student portfolio documenting practical learning in Linux, Bash scripting, API
 - **Expected Graduation:** 2030
 
 ## Repository Structure
-
 | Folder / File | Purpose | Course Outcome |
 |---|---|---|
 | [Linux](./Linux/) | Linux system profile and command practice | CO1 |
@@ -25,7 +23,6 @@ A student portfolio documenting practical learning in Linux, Bash scripting, API
 | [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) | Learning roadmap at repository root | CO4 |
 
 ## How to Explore
-
 1. Read the README inside each folder.
 2. Review the Linux system profile and recorded command output.
 3. Read the Bash scripts before running them.
@@ -34,7 +31,6 @@ A student portfolio documenting practical learning in Linux, Bash scripting, API
 6. Check the Screenshots folder for genuine evidence as it is added.
 
 ## Tools and Technologies
-
 - Ubuntu Linux / WSL2
 - Bash scripting
 - Git and GitHub
@@ -44,11 +40,9 @@ A student portfolio documenting practical learning in Linux, Bash scripting, API
 - Visual Studio Code
 
 ## Evidence and Academic Integrity
-
-Screenshots are intended to document actual work performed by the student. Add your own terminal, program-output, and professional-profile screenshots to the relevant folders. Do not use sample images or fabricated evidence.
+Screenshots should document actual work performed by the student. Add your own terminal, program-output, and professional-profile screenshots to the relevant folders. Do not use sample images or fabricated evidence.
 
 Never commit passwords, API tokens, or other secrets to this public repository.
 
 ---
-
 **Maintained by Aditya Kumar** | B.Tech CSE Core, Section D
