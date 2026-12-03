@@ -2,7 +2,6 @@
 
 # Create a compressed backup of the DeveloperPortfolio project.
 # The .git directory is excluded to keep the archive smaller.
-
 set -u
 
 SOURCE="$HOME/DeveloperPortfolio"
