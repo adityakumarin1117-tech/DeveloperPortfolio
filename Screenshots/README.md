@@ -1,19 +1,22 @@
-# Screenshots and Evidence
+# Screenshots and Practical Evidence
 
-Add genuine screenshots that demonstrate your completed capstone activities.
+This folder is reserved for genuine screenshots captured while completing the capstone activities.
 
-## Suggested organization
+## Recommended Folders
 
-- `Linux/` — terminal commands and system information.
-- `ShellScripts/` — scripts running successfully.
-- `API/` — API request, response, and JSON output.
-- `Portfolio/` — GitHub and LinkedIn profile evidence, plus portfolio preview.
+| Folder | Evidence to add |
+|---|---|
+| `Linux/` | CPU, memory, storage, Ubuntu, and kernel command output |
+| `ShellScripts/` | Successful execution of the system report, backup, and file organizer scripts |
+| `API/` | Python API request output and JSON response |
+| `Portfolio/` | Portfolio website and professional profile screenshots |
 
-Use clear filenames, for example:
+## Screenshot Guidelines
 
-- `linux-system-info.png`
-- `bash-backup-success.png`
-- `api-response.png`
-- `github-profile.png`
+- Capture your own screen while the practical is running.
+- Use clear filenames that describe the activity.
+- Make sure command output is readable.
+- Do not include passwords, access tokens, or private information.
+- Do not add sample images as if they were your own evidence.
 
-Create the subfolders above when you upload the screenshots. Do not upload placeholder images or screenshots containing passwords, tokens, or private data.
+The subfolders will contain screenshots as they are captured and uploaded.
