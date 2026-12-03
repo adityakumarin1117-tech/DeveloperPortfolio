@@ -1,31 +1,32 @@
-
 #!/bin/bash
 
-echo "=========================="
-echo "     MY SYSTEM REPORT"
-echo "=========================="
+# Display a simple report about the current Linux environment.
 
+set -u
+
+echo "================================"
+echo "        SYSTEM REPORT"
+echo "================================"
+
+echo
 echo "Current User:"
 whoami
 
-echo "Current Date:"
+echo
+echo "Current Date and Time:"
 date
 
+echo
 echo "Computer Name:"
 hostname
 
+echo
 echo "Memory Information:"
 free -h
 
-echo "Disk Information:"
+echo
+echo "Filesystem Disk Usage:"
 df -h
 
-echo "Report Completed!"
-
-#!/bin/bash
-echo "MY SYSTEM REPORT"
-whoami
-date
-hostname
-free -h
-df -h
+echo
+echo "System report completed."
